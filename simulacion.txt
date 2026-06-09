@@ -1,0 +1,180 @@
+Instituto Tecnológico de Santiago del Estero Tecnicatura en Programación Programación III- 2026
+Simulación Examen Parcial 2026
+1. Objetivos de la Evaluación
+ Demostrar el uso correcto y semántico de las etiquetas de HTML5.  Aplicar layouts modernos (Flexbox y/o CSS Grid) para la distribución de elementos.  Implementar un diseño responsivo utilizando Media Queries (Mobile First o Desktop First).  Garantizar buenas prácticas en la estructuración de estilos (modularidad, legibilidad y uso de variables
+CSS).
+2. Caso de Negocio: Plataforma de Gestión Interna "RedJudicial"
+El Poder Judicial necesita maquetar el prototipo de una nueva interfaz para su sistema de comunicación interna y gestión de requerimientos tecnológicos. Los estudiantes deberán desarrollar una página web estática que conste de las siguientes secciones integradas en una sola pantalla o estructuradas limpiamente. Requisitos de la Interfaz:
+ Encabezado (Header): Debe contener el logotipo institucional (puede simularse con texto/icono), el nombre de la plataforma ("RedJudicial") y un menú de navegación con tres enlaces funcionales (Inicio, Requerimientos, Mi Equipo).
+ Panel Principal (Dashboard / Main): o Sección de Bienvenida: Un banner con un título principal (<h1>) y un breve texto introductorio. o Grilla de Tarjetas (Cards): Un contenedor que muestre al menos 3 tarjetas que representen los pilares del equipo de desarrollo (ej. "Infraestructura", "Desarrollo de Software", "Soporte Técnico"). Cada tarjeta debe incluir un icono o imagen simulada, un subtítulo (<h2> o <h3>), una descripción y un botón de acción.
+ Formulario de Contacto / Reportes: Un formulario estético para enviar un "Reporte de Incidencia Técnica" que contenga campos para: Nombre, Correo Institucional, Área/Oficina, Tipo de Incidencia (Select) y un área de texto para la descripción.
+ Pie de Página (Footer): Información de derechos reservados y un texto secundario que indique la versión del sistema.
+3. Requisitos Técnicos Obligatorios
+HTML5 (Semántica y Estructura)
+ Utilizar exclusivamente etiquetas semánticas (<header>, <nav>, <main>, <section>, <article>, <aside>, <footer>).
+ Estructura de formularios correcta utilizando etiquetas <label> vinculadas explícitamente a sus respectivos <input>, <select> o <textarea> mediante el atributo id.
+ Uso correcto de la jerarquía de títulos (<h1> a <h3>). CSS3 (Diseño y Estilos)
+ Normalización: Incluir un reset básico (ej. box-sizing: border-box; margin: 0; padding: 0;).  Variables CSS: Definir al menos 4 variables globales (:root) para la paleta de colores (color primario
+institucional, color secundario, fondo y color de texto).  Maquetación Dinámica: Utilizar Flexbox para el menú de navegación y CSS Grid para la
+distribución de las tarjetas del panel principal.  Diseño Responsivo (Responsive Web Design): La interfaz debe adaptarse correctamente a dispositivos
+móviles (resolución menor a 768px) y a pantallas de escritorio, reordenando la grilla de tarjetas (de 1 columna en móvil a 3 columnas en escritorio).  Incluir al menos una animación, 1 transformación y una transición
+
+Instituto Tecnológico de Santiago del Estero
+
+Tecnicatura en Programación
+
+ Incluir listas ordenadas y desordenadas
+
+Programación III- 2026
+
+ Incluir enlaces (todos los incluidos en las presentaciones), anclas y tablas.
+
+ Estilos de Formulario: Los campos deben cambiar de estilo al recibir el foco (:focus) y el botón debe
+
+incluir un efecto visual al pasar el cursor (:hover).
+
+4. Criterios de Evaluación y Rúbrica
+
+Criterio
+
+Excelente (100%)
+
+Aceptable (70%)
+
+Insuficiente (40% o menos)
+
+Semántica HTML5
+
+Utiliza
+
+etiquetas
+
+semánticas de forma
+
+óptima; la estructura es
+
+lógica y accesible.
+
+Usa
+
+algunas
+
+etiquetas
+
+semánticas, pero
+
+mezcla elementos
+
+genéricos (<div>)
+
+de
+
+forma
+
+innecesaria.
+
+Estructura basada enteramente en <div> o <table>. No hay orden jerárquico.
+
+Diseño y Layout (CSS)
+
+Domina Flexbox y Grid. Los elementos se alinean perfectamente y respetan el flujo visual.
+
+Aplica Flexbox o
+
+Grid,
+
+pero
+
+presenta errores
+
+menores
+
+de
+
+alineación
+
+o
+
+desbordamiento de
+
+contenido.
+
+No utiliza layouts
+
+modernos. Depende
+
+de
+
+floats
+
+o
+
+posicionamiento
+
+absoluto erróneo.
+
+Responsividad
+
+El sitio es completamente
+
+adaptable. No hay
+
+desbordamiento
+
+horizontal
+
+en
+
+resoluciones móviles.
+
+Utiliza Media Queries, pero algunos elementos se cortan o se ven amontonados en pantallas chicas.
+
+El sitio no es responsivo. Se rompe el diseño al achicar la pantalla.
+
+Buenas Prácticas y Código
+
+Código limpio, identado,
+
+con
+
+comentarios
+
+pertinentes y uso correcto
+
+de variables CSS.
+
+El código es
+
+funcional pero está
+
+desorganizado o
+
+carece
+
+de
+
+consistencia en el
+
+nombramiento de
+
+clases.
+
+Código redundante,
+
+estilos en línea
+
+(style="...")
+
+o
+
+selectores demasiado
+
+genéricos que rompen
+
+la cascada.
+
+5. Pautas de Entrega
+ El examen debe estructurarse en una carpeta raíz que contenga un archivo index.html y una subcarpeta css/ con el archivo styles.css.
+ Subir el archivo a la plataforma en formato .rar con el nombre PrimerParcial-ApellidoNombre.rar, que incluya index el archivo index.html y una subcarpeta css/ con el archivo styles.css.
+
+
